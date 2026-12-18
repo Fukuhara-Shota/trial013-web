@@ -69169,7 +69169,7 @@ if(j!=null){s=i.f
 s===$&&A.a()
 s=s.x
 s===$&&A.a()
-s=s*i.r>=j.gdV()+0.15+0.75+0.45}else s=!0
+s=s*i.r>=j.gdV()+0.05+0.45+0.5}else s=!0
 if(s)return 0
 for(s=i.w,q=s.length,p=i.f,o=i.r,r=0,m=0;m<q;++m){l=s[m]
 if(l.Q==="gather"){p===$&&A.a()
@@ -69437,13 +69437,13 @@ o=q.hq(k,r)
 j=q.iC(r)
 i=q.hq(k,r)
 h=q.hq(k,r)
-n.push(new A.dB(s,o.b,0.45+k*0.055,0.55,j.b,e.e[k],!1,0,!0,!0,f,"gather",f,(k-p)*0.055,h.a,i.c,0.6556671449067432,0.7714285714285715,1,0,!1))}e=q.hq(l,r)
+n.push(new A.dB(s,o.b,0.2+k*0.04,0.44,j.b,e.e[k],!1,0,!0,!0,f,"gather",f,(k-p)*0.055,h.a,i.c,0.6556671449067432,0.7714285714285715,1,0,!1))}e=q.hq(l,r)
 s=q.iC(r).a[l]
 o=m.gdV()
 j=q.hq(l,r)
-n.push(A.ak4(f,f,0.6,0.6556671449067432,1,(l-p)*0.055,q.iC(r).b,0,!1,!1,e.b,!1,!1,o+0.15+0.75+0.45,0.7714285714285715,0,q.hq(l,r).a,f,"setDown",s,j.c))
+n.push(A.ak4(f,f,0.6,0.6556671449067432,1,(l-p)*0.055,q.iC(r).b,0,!1,!1,e.b,!1,!1,o+0.05+0.45+0.5,0.7714285714285715,0,q.hq(l,r).a,f,"setDown",s,j.c))
 g.ad(new A.a6F(g,m))
-g.oQ(n,m.gdV()+0.15+0.75+0.45+0.6+0.2+0.55)},
+g.oQ(n,m.gdV()+0.05+0.45+0.5+0.6+0.08+0.32)},
 We(){var s,r,q=this
 if(q.ch!==B.aH)return
 s=q.to
@@ -69474,7 +69474,7 @@ s===$&&A.a()
 s=s.x
 s===$&&A.a()
 s*=this.r
-return s<0.3||s>=r.gdV()+0.15+0.75+0.45},
+return s<0.1||s>=r.gdV()+0.05+0.45+0.5},
 a4j(){this.ad(new A.a6I(this))
 this.oQ(B.bq,1.42)},
 Wh(){var s,r,q=this
@@ -69905,7 +69905,7 @@ if(g.ch===B.aH)if(e!=null){d=g.f
 d===$&&A.a()
 d=d.x
 d===$&&A.a()
-d=d*g.r<e.gdV()+0.15+0.75+0.45+0.6}if(d)return B.ba
+d=d*g.r<e.gdV()+0.05+0.45+0.5+0.6}if(d)return B.ba
 s=a.e.length
 r=g.fw(b.a,b.b)
 q=r.iC(s)
@@ -69914,7 +69914,7 @@ d=g.f
 d===$&&A.a()
 d=d.x
 d===$&&A.a()
-o=A.afA(d*g.r,e.gdV()+0.15+0.75+0.45+0.6+0.2,e.gdV()+0.15+0.75+0.45+0.6+0.2+0.55)
+o=A.afA(d*g.r,e.gdV()+0.05+0.45+0.5+0.6+0.08,e.gdV()+0.05+0.45+0.5+0.6+0.08+0.32)
 n=q.a[p]
 m=q.b
 d=m/0.6556671449067432
@@ -71257,16 +71257,16 @@ o=(a-0.8500000000000001)/0.45
 n=o>=0&&o<=1?(1-Math.cos(6.283185307179586*o))/2:0
 return new A.oS(1-(1-m.a)*(s*(1-r)),q*(1-p),m.b*n,m.c*0.008*n+m.d*0.0035*(A.ue(a,1.45,1.7000000000000002)*(1-A.ue(a,1.8,2))))}}
 A.TT.prototype={
-gdV(){return 0.45+Math.max(0,this.a-1)*0.055+0.55},
+gdV(){return 0.2+Math.max(0,this.a-1)*0.04+0.44},
 j1(a){var s=this
-if(a>=s.gdV()+0.15+0.75+0.45+0.6+0.1)return s.b
-if(a>=0.55)return s.c?B.ya:B.yb
+if(a>=s.gdV()+0.05+0.45+0.5+0.6+0.05)return s.b
+if(a>=0.35)return s.c?B.ya:B.yb
 return s.b},
 CJ(a){var s,r,q,p,o=this
-if(a<=0||a>=o.gdV()+0.15+0.75+0.45)return B.iJ
-s=A.afA(a,o.gdV()+0.15,o.gdV()+0.15+0.75)
-r=A.afA(a,o.gdV()+0.15+0.1,o.gdV()+0.15+0.75)
-q=(a-(o.gdV()+0.15+0.75+0.03))/(o.gdV()+0.15+0.75+0.45-(o.gdV()+0.15+0.75)-0.03)
+if(a<=0||a>=o.gdV()+0.05+0.45+0.5)return B.iJ
+s=A.afA(a,o.gdV()+0.05,o.gdV()+0.05+0.45)
+r=A.afA(a,o.gdV()+0.05+0.1,o.gdV()+0.05+0.45)
+q=(a-(o.gdV()+0.05+0.45+0.03))/(o.gdV()+0.05+0.45+0.5-(o.gdV()+0.05+0.45)-0.03)
 p=q>=0&&q<=1?(1-Math.cos(6.283185307179586*q))/2:0
 return new A.oS(1-0.87*s,r,o.d*p,o.e*0.006*p)}}
 A.wv.prototype={
