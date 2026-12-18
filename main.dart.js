@@ -23283,7 +23283,7 @@ $iEA:1}
 A.acG.prototype={
 $1(a){var s=A.ci().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"https://www.gstatic.com/flutter-canvaskit/95122026668d749d712dbdb069255e7385e5029f/":s)+a},
+return(s==null?"canvaskit/":s)+a},
 $S:104}
 A.Cg.prototype={
 l(){if(this.b)return
