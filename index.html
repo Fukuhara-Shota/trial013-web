@@ -20,10 +20,26 @@
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="Web trial build.">
 
+  <!--
+    Fit the *visible* viewport, not the full canvas: without a
+    viewport meta, mobile Safari lays the page out on a ~980px
+    layout viewport and the game canvas ends up larger than the
+    visible area (header and score clipped at the sides, the
+    exchange button and deck count hidden under the toolbar).
+    viewport-fit=cover + device-width makes the layout viewport
+    match the device, and the fixed, non-scrolling body below
+    keeps the canvas glued to the visible area in a Safari tab.
+    Installed to the home screen (standalone), the same metas
+    give a true full-screen launch with no Safari chrome at all.
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="trial013">
+  <meta name="theme-color" content="#17121F">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
@@ -31,8 +47,48 @@
 
   <title>trial013</title>
   <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      background-color: #17121F;
+    }
+    body {
+      /* No scrolling, no overscroll, no pull-to-refresh: the
+         game canvas owns the whole visible viewport. */
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      overscroll-behavior: none;
+      touch-action: none;
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+  </style>
 </head>
 <body>
+  <script>
+    // Keep the body glued to the *visible* viewport height:
+    // in a Safari tab the layout viewport can extend under the
+    // browser chrome, which used to push the game's bottom edge
+    // (exchange button, deck count) out of sight. The visual
+    // viewport tracks exactly what the user can see.
+    (function () {
+      function fitBody() {
+        if (window.visualViewport) {
+          document.body.style.height = window.visualViewport.height + 'px';
+        }
+      }
+      if (window.visualViewport) {
+        window.visualViewport.addEventListener('resize', fitBody);
+      }
+      window.addEventListener('orientationchange', fitBody);
+      fitBody();
+    })();
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
