@@ -69795,14 +69795,17 @@ r===$&&A.a()
 r=r.x
 r===$&&A.a()
 q.cy=s.ec(r*q.r)},
-a4d(){var s,r=this
-if(r.CW!==B.aJ)return
-s=r.f
+a4d(){var s,r,q=this
+if(q.CW!==B.aJ)return
+s=q.f
 s===$&&A.a()
 s.cI()
-r.w=B.br
-r.x1=null
-r.rt()},
+q.w=B.br
+s=q.x1
+r=s==null?null:s.b
+q.x1=null
+if(r!=null)q.cy=r
+q.rt()},
 goi(){var s,r=this,q=r.x1
 if(r.CW===B.aJ&&q!=null){s=r.f
 s===$&&A.a()
@@ -69962,8 +69965,9 @@ if(r.CW!==B.Z)return
 s=r.f
 s===$&&A.a()
 s.cI()
-if(!r.to){r.to=!0
-r.Wo()}r.y2=r.y1=r.xr=null
+if(!r.to)r.to=!0
+r.Wo()
+r.y2=r.y1=r.xr=null
 r.rt()},
 Wo(){var s,r=this
 switch(r.x2.a){case 0:s=B.mo
